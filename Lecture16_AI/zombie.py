@@ -193,7 +193,7 @@ class Zombie:
 
         c2 = Condition('소년 공 개수 > 좀비 공 개수?', self.ball_count_compare)
         a6 = Action('도망가기', self.avoid_boy)
-        root = avoid_boy= Sequence('소년으로부터 도망가기', c1, a6)
+        root = avoid_boy = Sequence('소년으로부터 도망가기', c1, a6)
 
         self.bt = BehaviorTree(root)
 
